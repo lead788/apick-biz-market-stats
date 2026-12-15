@@ -1,0 +1,57 @@
+{
+  "sampleKind": "none",
+  "sampleFile": "sample.txt",
+  "sampleOptions": {
+    "sido": "서울특별시"
+  },
+  "mock": {
+    "/rest/biz_search_stats": {
+      "total": 10000,
+      "regions": [
+        {
+          "name": "서울특별시",
+          "count": 1631325
+        }
+      ],
+      "industries": [
+        {
+          "name": "의류/패션/잡화/뷰티",
+          "count": 109689
+        },
+        {
+          "name": "카페",
+          "count": 8210
+        }
+      ],
+      "statuses": [
+        {
+          "status": "active",
+          "status_label": "영업",
+          "count": 1076028
+        }
+      ]
+    }
+  },
+  "expect": {
+    "업종": "의류/패션/잡화/뷰티",
+    "사업자 수": 109689
+  },
+  "expectedRows": [
+    {
+      "업종": "의류/패션/잡화/뷰티",
+      "사업자 수": 109689,
+      "처리상태": "완료"
+    },
+    {
+      "업종": "카페",
+      "사업자 수": 8210,
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/biz_search_stats"
+  ],
+  "expectedFirstParams": {
+    "sido": "서울특별시"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "apick-biz-market-stats",
+  "version": "1.0.0",
+  "description": "지역 업종 시장 통계 — 지역별 사업자 수를 업종별로 집계해 시장 규모를 한눈에 봅니다. 창업·입지 검토용입니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "biz-market-stats": "bin/biz-market-stats.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/biz-market-stats.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "market",
+    "statistics"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
